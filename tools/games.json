@@ -1,5 +1,21 @@
 [
   {
+    "slug": "capybara-town",
+    "name": "Capybara Town",
+    "store_name": "Capybara Town: Idle Tycoon",
+    "package": "com.afterhours.capybaratown",
+    "live": false,
+    "genre": "Simulation",
+    "line": "Run cozy capybara shops, serve customers and grow a little town.",
+    "about": "Open a tiny corner shop, hire capybara staff and watch customers line up for snacks. Upgrade the counters, earn stars, open new shops along the street and collect what the town earned while you were away.",
+    "highlights": [
+      "Shops to open and upgrade one star at a time",
+      "Capybara staff and customers in their own outfits",
+      "Earnings that keep coming while the game is closed"
+    ],
+    "video": ""
+  },
+  {
     "slug": "sand-haulers",
     "name": "Sand Haulers",
     "store_name": "Sand Haulers: Color Sort",
