@@ -231,8 +231,9 @@ def site_header() -> str:
 
 
 def site_footer() -> str:
-    """The footer on every page; its Games column lists the live games."""
-    games = [f'<li><a href="/games/{g["slug"]}/">{e(g["name"])}</a></li>' for g in live_games()]
+    """The footer on every page; its Games column lists the first two live games, then All games
+    (three rows, like the Studio and Legal columns)."""
+    games = [f'<li><a href="/games/{g["slug"]}/">{e(g["name"])}</a></li>' for g in live_games()[:2]]
     games.append('<li><a href="/#games">All games</a></li>')
     games_html = "".join(games)
     return f"""<footer>
