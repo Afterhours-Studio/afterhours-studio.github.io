@@ -49,7 +49,7 @@
           <a class="btn" href="#partner">Work with us</a>
         </div>
         <!-- STATS:START -->
-        <div class="stats"><div><b>7</b><span>games made</span></div><div><b>4</b><span>live on Google Play</span></div><div><b>3</b><span>coming soon</span></div></div>
+        <div class="stats"><div><b>8</b><span>games made</span></div><div><b>4</b><span>live on Google Play</span></div><div><b>4</b><span>coming soon</span></div></div>
         <!-- STATS:END -->
       </div>
       <div class="showcase">
@@ -126,6 +126,13 @@
             <p>Soak cute capybaras and grow a relaxing hot spring onsen.</p>
           </div>
         </a>
+        <a class="dev-card" href="/games/voxel-plane/" data-game="voxel-plane">
+          <div class="art"><img src="/assets/games/voxel-plane/feature.webp" alt="Voxel Plane feature art" width="1024" height="500" loading="lazy"><span class="chip">In development</span></div>
+          <div class="body">
+            <div class="row"><img src="/assets/games/voxel-plane/icon.webp" alt="Voxel Plane app icon" width="40" height="40" loading="lazy"><div><h3>Voxel Plane</h3><span class="genre">Action</span></div></div>
+            <p>Fly a toy voxel plane, shoot down drones and upgrade it from scrap to ace.</p>
+          </div>
+        </a>
         <a class="dev-card" href="/games/capybara-town/" data-game="capybara-town">
           <div class="art"><img src="/assets/games/capybara-town/feature.webp" alt="Capybara Town feature art" width="1024" height="500" loading="lazy"><span class="chip">In development</span></div>
           <div class="body">
@@ -200,6 +207,27 @@
   <button class="game-modal-close" type="button" aria-label="Close">&times;</button>
   <div class="game-modal-body game-card"></div>
 </dialog>
+<template id="game-voxel-plane">
+    <div class="card-head">
+      <img src="/assets/games/voxel-plane/icon.webp" alt="Voxel Plane app icon" width="76" height="76">
+      <div>
+        <div class="meta"><span class="chip">In development</span>Action<span class="sep" aria-hidden="true"></span>Android</div>
+        <h2>Voxel Plane</h2>
+      </div>
+    </div>
+    <div class="card-body">
+      <div class="media feature-art"><img src="/assets/games/voxel-plane/feature.webp" alt="Voxel Plane feature art" width="1024" height="500" loading="lazy"></div>
+      <div class="card-text">
+        <p class="card-about">Your plane flies itself; one finger moves the crosshair and it fires on its own. Dodge enemy fire, collect coins from every drone you down, then land to upgrade. Each part you improve changes how the plane looks, until it is ready for the boss at the end of the chapter.</p>
+        <ul class="card-points"><li>One-finger aiming with auto fire</li><li>A plane that visibly levels up with every upgrade</li><li>Boss fights at the end of each chapter</li></ul>
+        <p class="actions">
+          <a class="play" href="https://play.google.com/store/apps/details?id=com.afterhours.voxelplane" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4 3.5v17l9.2-8.5L4 3.5Zm10.4 9.6 2.6 2.4-10.7 6.1 8.1-8.5Zm0-2.2L6.3 2.4 17 8.5l-2.6 2.4Zm4.2-1.5 2.9 1.7c.7.4.7 1.4 0 1.8l-2.9 1.7-2.8-2.6 2.8-2.6Z"/></svg>Get it on Google Play</a>
+          <span class="play disabled" aria-disabled="true">App Store soon</span>
+        </p>
+        <p class="note">The Google Play link works once the game is published.</p>
+      </div>
+    </div>
+</template>
 <template id="game-capybara-town">
     <div class="card-head">
       <img src="/assets/games/capybara-town/icon.webp" alt="Capybara Town app icon" width="76" height="76">
