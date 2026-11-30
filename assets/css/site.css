@@ -109,11 +109,11 @@ h1, h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -.02
 .dev-card .art { aspect-ratio: 1024 / 500; overflow: hidden; position: relative; }
 .dev-card .art img, .dev-card .art video { width: 100%; height: 100%; object-fit: cover; }
 .dev-card .art .chip { position: absolute; left: 12px; top: 12px; backdrop-filter: blur(8px); background: color-mix(in srgb, var(--raised) 85%, transparent); }
-.dev-card .body { padding: 18px 18px 22px; }
-.dev-card .row { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
-.dev-card .row img { width: 40px; height: 40px; border-radius: 11px; }
-.dev-card h3 { font-size: 20px; }
-.dev-card .genre { color: var(--muted); font-size: 13px; }
+.dev-card .body { padding: 18px 16px 22px; }
+.dev-card .row { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.dev-card .row img { width: 44px; height: 44px; border-radius: 12px; flex: none; }
+.dev-card h3 { font-size: 21px; line-height: 1.2; white-space: nowrap; }
+.dev-card .genre { display: block; margin-top: 3px; color: var(--muted); font-size: 14px; line-height: 1.3; }
 .dev-card p { color: var(--muted); font-size: 15px; margin: 0; }
 
 /* Studio: story on the left, the three pillars stacked on the right at equal heights */
