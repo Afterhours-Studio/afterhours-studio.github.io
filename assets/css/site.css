@@ -102,7 +102,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -.02
 .more-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin: 64px 0 20px; }
 .more-head h2 { font-size: clamp(24px, 2.6vw, 30px); }
 .more-head p { color: var(--muted); margin: 0; font-size: 15px; }
-.more-row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(260px, calc((100% - 3 * 20px) / 4)); gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding: 4px 4px 18px; margin: -4px -4px 0; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.more-row { display: grid; grid-auto-flow: column; grid-auto-columns: max(260px, calc((100% - 3 * 20px) / 4)); gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding: 4px 4px 18px; margin: -4px -4px 0; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
 .more-row > a { scroll-snap-align: start; }
 .dev-card { border-radius: 22px; overflow: hidden; background: var(--raised); border: 1px solid var(--line); transition: transform .2s ease, box-shadow .2s ease; }
 .dev-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
