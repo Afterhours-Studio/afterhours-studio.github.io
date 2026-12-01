@@ -99,22 +99,6 @@
     "video": "/assets/games/slide-pop/gameplay.mp4"
   },
   {
-    "slug": "voxel-plane",
-    "name": "Voxel Plane",
-    "store_name": "Voxel Plane",
-    "package": "com.afterhours.voxelplane",
-    "live": false,
-    "genre": "Action",
-    "line": "Fly a toy voxel plane, shoot down drones and upgrade it from scrap to ace.",
-    "about": "Your plane flies itself; one finger moves the crosshair and it fires on its own. Dodge enemy fire, collect coins from every drone you down, then land to upgrade. Each part you improve changes how the plane looks, until it is ready for the boss at the end of the chapter.",
-    "highlights": [
-      "One-finger aiming with auto fire",
-      "A plane that visibly levels up with every upgrade",
-      "Boss fights at the end of each chapter"
-    ],
-    "video": ""
-  },
-  {
     "slug": "capybara-town",
     "name": "Capybara Town",
     "store_name": "Capybara Town: Idle Tycoon",
@@ -127,6 +111,22 @@
       "Shops to open and upgrade one star at a time",
       "Capybara staff and customers in their own outfits",
       "Earnings that keep coming while the game is closed"
+    ],
+    "video": ""
+  },
+  {
+    "slug": "voxel-plane",
+    "name": "Voxel Plane",
+    "store_name": "Voxel Plane",
+    "package": "com.afterhours.voxelplane",
+    "live": false,
+    "genre": "Action",
+    "line": "Fly a toy voxel plane, shoot down drones and upgrade it from scrap to ace.",
+    "about": "Your plane flies itself; one finger moves the crosshair and it fires on its own. Dodge enemy fire, collect coins from every drone you down, then land to upgrade. Each part you improve changes how the plane looks, until it is ready for the boss at the end of the chapter.",
+    "highlights": [
+      "One-finger aiming with auto fire",
+      "A plane that visibly levels up with every upgrade",
+      "Boss fights at the end of each chapter"
     ],
     "video": ""
   }
