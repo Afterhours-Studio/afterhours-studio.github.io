@@ -16,6 +16,22 @@
     "video": "/assets/games/sand-haulers/gameplay.mp4"
   },
   {
+    "slug": "tippy-cubes",
+    "name": "Tippy Cubes",
+    "store_name": "Tippy Cubes: Tilt Match Puzzle",
+    "package": "com.afterhours.tippy.cubes",
+    "live": false,
+    "genre": "Puzzle",
+    "line": "Tilt the board, slide every cube at once and pop matching colours.",
+    "about": "Swipe to tip the whole board and every cube slides until it hits a wall or another cube. Cubes of the same colour pop when they touch. Clear the board within the tilt limit, but one tilt moves everything, so think a few moves ahead.",
+    "highlights": [
+      "One swipe moves every cube on the board together",
+      "Special cubes: ice, bombs, arrows, ghosts and more",
+      "Earn three stars by solving each level in the fewest tilts"
+    ],
+    "video": ""
+  },
+  {
     "slug": "sheep-loop",
     "name": "Sheep Loop",
     "store_name": "Sheep Loop: Flock Sort Puzzle",
