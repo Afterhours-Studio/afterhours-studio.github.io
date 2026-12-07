@@ -16,20 +16,20 @@
     "video": ""
   },
   {
-    "slug": "sand-haulers",
-    "name": "Sand Haulers",
-    "store_name": "Sand Haulers: Color Sort",
-    "package": "com.afterhours.sandhaulers",
+    "slug": "slide-pop",
+    "name": "Slide Pop",
+    "store_name": "Slide Pop: Cube Match Puzzle",
+    "package": "com.afterhours.slidepop",
     "live": true,
     "genre": "Puzzle",
-    "line": "Swipe a picture made of sand and fill every toy truck with its own colour.",
-    "about": "Every level is a picture made of coloured sand. Swipe to carve it and the grains pour down to the road, where dump trucks collect only the sand of their colour. Fill every truck to clear the picture, but keep the container from overflowing.",
+    "line": "Slide colourful cubes, match three and clear the board before time runs out.",
+    "about": "Swipe a jelly cube and it slides until something stops it. Line up three of the same colour and they pop. Easy to learn, tricky to master.",
     "highlights": [
-      "Satisfying sand that slides, pours and settles",
-      "Cute toy trucks looping the road below",
-      "Plan which part to dig first so each colour reaches its truck"
+      "A countdown on every board",
+      "Boosters for the tight spots",
+      "Quick levels for a spare minute"
     ],
-    "video": "/assets/games/sand-haulers/gameplay.mp4"
+    "video": "/assets/games/slide-pop/gameplay.mp4"
   },
   {
     "slug": "tippy-cubes",
@@ -98,21 +98,21 @@
     "video": ""
   },
   {
-    "slug": "slide-pop",
-    "name": "Slide Pop",
-    "store_name": "Slide Pop: Cube Match Puzzle",
-    "package": "com.afterhours.slidepop",
+    "slug": "sand-haulers",
+    "name": "Sand Haulers",
+    "store_name": "Sand Haulers: Color Sort",
+    "package": "com.afterhours.sandhaulers",
     "live": true,
-    "featured": true,
     "genre": "Puzzle",
-    "line": "Slide colourful cubes, match three and clear the board before time runs out.",
-    "about": "Swipe a jelly cube and it slides until something stops it. Line up three of the same colour and they pop. Easy to learn, tricky to master.",
+    "line": "Swipe a picture made of sand and fill every toy truck with its own colour.",
+    "about": "Every level is a picture made of coloured sand. Swipe to carve it and the grains pour down to the road, where dump trucks collect only the sand of their colour. Fill every truck to clear the picture, but keep the container from overflowing.",
     "highlights": [
-      "A countdown on every board",
-      "Boosters for the tight spots",
-      "Quick levels for a spare minute"
+      "Satisfying sand that slides, pours and settles",
+      "Cute toy trucks looping the road below",
+      "Plan which part to dig first so each colour reaches its truck"
     ],
-    "video": "/assets/games/slide-pop/gameplay.mp4"
+    "video": "/assets/games/sand-haulers/gameplay.mp4",
+    "featured": true
   },
   {
     "slug": "capybara-town",
