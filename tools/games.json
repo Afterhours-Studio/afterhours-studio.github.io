@@ -1,10 +1,26 @@
 [
   {
+    "slug": "capybara-onsen",
+    "name": "Capybara Onsen",
+    "store_name": "Capybara Onsen: Cozy Idle",
+    "package": "com.afterhours.cpbronsen",
+    "live": true,
+    "genre": "Casual",
+    "line": "Soak cute capybaras and grow a relaxing hot spring onsen.",
+    "about": "Capybaras love a hot soak. Let them relax, earn coins while they bathe and turn a small pool into a hot spring resort. It keeps earning while the game is closed.",
+    "highlights": [
+      "Saunas, foot baths and bamboo gardens to build",
+      "Capybaras that nap, soak and wander on their own",
+      "Daily quests, events and gifts to come back to"
+    ],
+    "video": ""
+  },
+  {
     "slug": "sand-haulers",
     "name": "Sand Haulers",
     "store_name": "Sand Haulers: Color Sort",
     "package": "com.afterhours.sandhaulers",
-    "live": false,
+    "live": true,
     "genre": "Puzzle",
     "line": "Swipe a picture made of sand and fill every toy truck with its own colour.",
     "about": "Every level is a picture made of coloured sand. Swipe to carve it and the grains pour down to the road, where dump trucks collect only the sand of their colour. Fill every truck to clear the picture, but keep the container from overflowing.",
@@ -78,22 +94,6 @@
       "Animal heroes, each with their own role in the squad",
       "A different path through the jungle every run",
       "A boss waiting at the end of each chapter"
-    ],
-    "video": ""
-  },
-  {
-    "slug": "capybara-onsen",
-    "name": "Capybara Onsen",
-    "store_name": "Capybara Onsen: Cozy Idle",
-    "package": "com.afterhours.cpbronsen",
-    "live": true,
-    "genre": "Casual",
-    "line": "Soak cute capybaras and grow a relaxing hot spring onsen.",
-    "about": "Capybaras love a hot soak. Let them relax, earn coins while they bathe and turn a small pool into a hot spring resort. It keeps earning while the game is closed.",
-    "highlights": [
-      "Saunas, foot baths and bamboo gardens to build",
-      "Capybaras that nap, soak and wander on their own",
-      "Daily quests, events and gifts to come back to"
     ],
     "video": ""
   },
