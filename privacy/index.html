@@ -33,7 +33,7 @@
 <header>
   <p class="eyebrow">Afterhours Studio</p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: 19 November 2026</p>
+  <p class="meta">Last updated: 7 December 2026</p>
 </header>
 
 <p>This Privacy Policy explains how <strong>Afterhours Studio</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;) handles
@@ -50,11 +50,11 @@ Games.</p>
 <ul>
   <li>We do not ask you to create an account with us, and we do not ask for your name, email address, phone number or payment details.</li>
   <li>Some of our Games offer an optional Google Play Games sign-in, with cloud save to your own Google account. It is never required, and the Game works without it.</li>
-  <li>Our Games display advertising, offer optional in-app purchases, and use crash and usage analytics. Advertising, purchases and crash reporting are provided by Google.</li>
+  <li>Our Games display advertising, offer optional in-app purchases, and use crash and usage analytics. Advertising is provided by Unity LevelPlay and Unity Ads (a few Games use Google AdMob instead); purchases and crash reporting are provided by Google.</li>
   <li>Usage analytics also go to Playmetry, an analytics server we run ourselves. It receives the same kinds of technical and usage data, and no one else has access to it.</li>
   <li>Those services automatically collect technical identifiers and usage data, described in detail below.</li>
   <li>We do not sell your personal information for money. Advertising identifiers are made
-      available to Google for personalised advertising, which some US state laws treat as
+      available to our advertising partners (Unity, or Google where a Game uses AdMob) for personalised advertising, which some US state laws treat as
       &ldquo;sharing&rdquo;. You can opt out at any time, as described below.</li>
 </ul>
 
@@ -65,14 +65,32 @@ Games.</p>
 which receives the same kinds of technical and usage data. None of it asks you to type anything
 in, and none of it identifies you by name.</p>
 
-<h3>Google AdMob (advertising)</h3>
+<h3>Unity LevelPlay and Unity Ads (advertising)</h3>
+<p>Our Games show rewarded and interstitial ads through Unity LevelPlay, a mediation service of Unity
+Technologies, which delivers ads from Unity Ads and may pass ad requests to other ad networks it works with.</p>
 <table>
   <tr><th>Data</th><th>Purpose</th></tr>
-  <tr><td>Advertising ID (a resettable device identifier)</td><td>Serving and measuring ads, limiting repeated ads, fraud prevention</td></tr>
+  <tr><td>Advertising ID (a resettable device identifier) and app set ID</td><td>Serving and measuring ads, limiting repeated ads, fraud prevention</td></tr>
   <tr><td>Device information (model, operating system version, language, screen size, network type)</td><td>Delivering ads that render correctly</td></tr>
   <tr><td>Approximate location, derived from IP address (typically country or region level)</td><td>Showing region-appropriate ads and complying with local law</td></tr>
-  <tr><td>Ad interaction events (impressions, clicks)</td><td>Measuring ad performance and calculating revenue</td></tr>
+  <tr><td>Ad interaction events (impressions, clicks, rewards)</td><td>Measuring ad performance and calculating revenue</td></tr>
 </table>
+<p>Unity handles this data under the
+<a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity Game Player and App User Privacy Policy</a>.</p>
+
+<h3>Google AdMob (advertising, in a few Games)</h3>
+<p>A few of our Games show ads through Google AdMob instead of Unity LevelPlay. AdMob collects the
+same kinds of data listed in the table above, for the same purposes.</p>
+
+<h3>InMobi Choice (consent)</h3>
+<p>In the European Economic Area, the United Kingdom, Switzerland and US states with comprehensive
+privacy laws, the Game asks for your advertising and data choices through InMobi Choice, a consent
+tool that follows the IAB Transparency and Consent Framework and the IAB Global Privacy Platform.
+Your choices are stored on your device and passed to the ad networks with each ad request. InMobi
+receives technical data needed to record your choice (device type, approximate region, consent
+string), under the
+<a href="https://www.inmobi.com/privacy-policy" rel="noopener">InMobi privacy policy</a>.
+Games that use AdMob ask through the Google User Messaging Platform instead.</p>
 
 <h3>Google Firebase Analytics (usage analytics)</h3>
 <table>
@@ -183,13 +201,16 @@ to identify you by name.</p>
 
 <h2>Sharing</h2>
 
-<p>Data collected by the SDKs listed above is transmitted to <strong>Google LLC</strong>. Data
+<p>Data collected by the SDKs listed above is transmitted to <strong>Google LLC</strong>,
+<strong>Unity Technologies</strong> (advertising) and <strong>InMobi</strong> (consent). Data
 collected by Playmetry is not shared with anyone: it stays on our own server.</p>
 
 <ul>
   <li><strong>Firebase Analytics and Crashlytics</strong> process data on our behalf, as our service provider.</li>
-  <li><strong>AdMob</strong> also uses data for its own advertising purposes, including serving
-      personalised ads across its network where you have consented to that.</li>
+  <li><strong>Unity LevelPlay, Unity Ads</strong> and, in the Games that use it, <strong>AdMob</strong>
+      also use data for their own advertising purposes, including serving personalised ads across
+      their networks where you have consented to that.</li>
+  <li><strong>InMobi Choice</strong> records your consent choices on our behalf.</li>
   <li><strong>Google Play Games</strong>, where you sign in, provides your player ID and gamer tag
       to the Game and holds your saved game data in your own Google account. We do not have access
       to that storage, and we do not pass your player ID or gamer tag to anyone.</li>
@@ -216,11 +237,11 @@ collected by Playmetry is not shared with anyone: it stays on our own server.</p
 
 <h2>International transfers</h2>
 
-<p>Google processes and stores the data described above on servers located in the United States
+<p>Google, Unity and InMobi process and store the data described above on servers located in the United States
 and in other countries, which may have data protection laws that differ from those of your own
 country. Where data originating in the European Economic Area, the United Kingdom or
 Switzerland is transferred outside those territories, the transfer relies on the safeguards
-Google puts in place for its own services, including the European Commission Standard
+each of them puts in place for its own services, including the European Commission Standard
 Contractual Clauses and, where applicable, the EU-U.S. Data Privacy Framework. Details are set
 out in Google&rsquo;s
 <a href="https://business.safety.google/privacy/" rel="noopener">privacy and compliance documentation</a>.</p>
@@ -234,8 +255,9 @@ out in Google&rsquo;s
       option. You will still see ads, but they will not be based on your interests.</li>
   <li><strong>Consent in the EEA, the UK and Switzerland.</strong> Where required, our Games show a
       consent request before any advertising identifier is used for personalisation, via
-      the Google User Messaging Platform. You may change or withdraw your choice from the
-      Game settings or privacy screen.</li>
+      InMobi Choice (or the Google User Messaging Platform in Games that use AdMob). To change
+      or withdraw your choice later, email us at the address under <a href="#contact">Contact</a>
+      and we will reset it, or turn off ad personalisation in Android settings as described above.</li>
   <li><strong>Industry opt-out tools.</strong> These are operated by third parties, not by us:
       <a href="https://optout.networkadvertising.org/" rel="noopener">Network Advertising Initiative</a>,
       <a href="https://optout.aboutads.info/" rel="noopener">Digital Advertising Alliance</a>,
@@ -244,6 +266,9 @@ out in Google&rsquo;s
   <li><strong>Google Play Games sign-in.</strong> Signing in is optional. You can decline it when a
       Game offers it, and you can sign out from the Game at any time. Once you sign out, the Game
       stops uploading your progress and continues from the save held on your device.</li>
+  <li><strong>Reminders.</strong> Some Games can send local reminders (for example, when your
+      lives are full). They are created on your device, send no data to us, and can be turned off
+      in the Game&rsquo;s settings or in your phone&rsquo;s notification settings.</li>
   <li><strong>Uninstall.</strong> Removing the Game stops all further collection.</li>
 </ul>
 
@@ -263,7 +288,7 @@ of data associated with your device, email
 </ul>
 
 <p>We will acknowledge the request within 30 days. We delete the matching Playmetry records on
-our own server ourselves, and forward the rest to Google for deletion of the associated records. You can delete your Advertising ID yourself at any time from Android
+our own server ourselves, and forward the rest to Google, Unity and InMobi for deletion of the associated records. You can delete your Advertising ID yourself at any time from Android
 settings, which takes effect immediately.</p>
 
 <p>If you have used the Google Play Games sign-in, your cloud save is held in your own Google
@@ -285,13 +310,15 @@ believe a child has provided us with personal information, contact us and we wil
 <h2>Retention</h2>
 
 <p>Apart from Playmetry, we do not store this data on our own systems. The rest is held by
-Google and deleted on the following schedule:</p>
+Google, Unity and InMobi and deleted on the following schedule:</p>
 
 <table>
   <tr><th>Data</th><th>Retention</th></tr>
   <tr><td>Firebase Analytics event and user-level data</td><td>Up to 14 months, then deleted automatically. Aggregated reports that do not identify any device may be kept longer.</td></tr>
   <tr><td>Firebase Crashlytics crash reports</td><td>90 days</td></tr>
-  <tr><td>AdMob advertising data</td><td>According to the <a href="https://policies.google.com/technologies/retention" rel="noopener">Google retention policy</a></td></tr>
+  <tr><td>Unity LevelPlay and Unity Ads advertising data</td><td>According to the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity privacy policy</a></td></tr>
+  <tr><td>InMobi Choice consent records</td><td>Stored on your device until you clear the Game&rsquo;s data; InMobi&rsquo;s own records according to the <a href="https://www.inmobi.com/privacy-policy" rel="noopener">InMobi privacy policy</a></td></tr>
+  <tr><td>AdMob advertising data (Games that use AdMob)</td><td>According to the <a href="https://policies.google.com/technologies/retention" rel="noopener">Google retention policy</a></td></tr>
   <tr><td>Google Play Games saved game data</td><td>Held in your Google account until you delete it, as described under <a href="#data-deletion">Data deletion requests</a></td></tr>
   <tr><td>Playmetry analytics on our own server</td><td>Kept while the Game is supported, and deleted on request</td></tr>
   <tr><td>Emails you send us</td><td>As long as needed to answer you, and no longer than 24 months</td></tr>
@@ -300,8 +327,8 @@ Google and deleted on the following schedule:</p>
 <h2>Security</h2>
 
 <p>All data described here is transmitted over encrypted connections (HTTPS/TLS). Because we do
-not host this data on our own infrastructure, it is stored on Google systems and protected by
-Google security measures.</p>
+not host this data on our own infrastructure (apart from Playmetry), it is stored on the systems of
+Google, Unity and InMobi and protected by their security measures.</p>
 
 <h2>Your rights</h2>
 
@@ -326,7 +353,7 @@ to opt out of its &ldquo;sale&rdquo; or &ldquo;sharing&rdquo; for targeted adver
 <p>We do not sell personal information for money. In the past 12 months, the categories
 &ldquo;identifiers&rdquo; (advertising ID), &ldquo;internet or other electronic network activity&rdquo;
 (in-game and ad interactions) and &ldquo;geolocation data&rdquo; (approximate, from IP address)
-have been made available to Google for personalised advertising, which may count as
+have been made available to Unity (and to Google, in Games that use AdMob) for personalised advertising, which may count as
 &ldquo;sharing&rdquo; under California law. To opt out, delete your Advertising ID or turn off ad
 personalisation in Android settings, as described in <a href="#your-choices">Your choices</a>.
 Because our Games are mobile apps, a browser-based Global Privacy Control signal does not reach
@@ -352,7 +379,7 @@ here, we do not respond to it.</p>
 &ldquo;Last updated&rdquo; date at the top of the page will change. Substantial changes will be
 announced in the Game or in its Google Play listing.</p>
 
-<h2>Contact</h2>
+<h2 id="contact">Contact</h2>
 
 <p>Afterhours Studio<br>
 Email: <a href="mailto:support@aftergamelab.com">support@aftergamelab.com</a></p>
