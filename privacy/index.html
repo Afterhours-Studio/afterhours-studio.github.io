@@ -33,13 +33,13 @@
 <header>
   <p class="eyebrow">Afterhours Studio</p>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: 7 December 2026</p>
+  <p class="meta">Last updated: 9 December 2026</p>
 </header>
 
 <p>This Privacy Policy explains how <strong>Afterhours Studio</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;) handles
 information in connection with the mobile games and applications we publish
 (each, the &ldquo;Game&rdquo;). It applies to <strong>all</strong> games published by Afterhours Studio
-on Google Play, unless a specific Game links to a different policy.</p>
+on Google Play and the Apple App Store, unless a specific Game links to a different policy.</p>
 
 <p>For the purposes of data protection law, Afterhours Studio is the data controller for the
 information described below. By installing and playing a Game you agree to the handling of
@@ -50,7 +50,8 @@ Games.</p>
 <ul>
   <li>We do not ask you to create an account with us, and we do not ask for your name, email address, phone number or payment details.</li>
   <li>Some of our Games offer an optional Google Play Games sign-in, with cloud save to your own Google account. It is never required, and the Game works without it.</li>
-  <li>Our Games display advertising, offer optional in-app purchases, and use crash and usage analytics. Advertising is provided by Unity LevelPlay and Unity Ads (a few Games use Google AdMob instead); purchases and crash reporting are provided by Google.</li>
+  <li>Our Games display advertising, offer optional in-app purchases, and use crash and usage analytics. Advertising is provided by Unity LevelPlay and Unity Ads (a few Games use Google AdMob instead); purchases are processed by Google Play on Android and by Apple (StoreKit) on iOS; crash reporting is provided by Google.</li>
+  <li>On iOS, the Game asks your permission through Apple&rsquo;s App Tracking Transparency prompt before your advertising identifier (IDFA) can be used. If you decline, ads are still shown but are not personalised using the IDFA.</li>
   <li>Usage analytics also go to Playmetry, an analytics server we run ourselves. It receives the same kinds of technical and usage data, and no one else has access to it.</li>
   <li>Those services automatically collect technical identifiers and usage data, described in detail below.</li>
   <li>We do not sell your personal information for money. Advertising identifiers are made
@@ -63,20 +64,32 @@ Games.</p>
 <p>Most of the data below is collected automatically by third-party software development kits
 (SDKs) embedded in our Games. We also run our own analytics server, described under Playmetry,
 which receives the same kinds of technical and usage data. None of it asks you to type anything
-in, and none of it identifies you by name.</p>
+in, and none of it identifies you by name. The Android and iOS versions of a Game use the same
+services, except where a section below says it applies to one platform only.</p>
 
 <h3>Unity LevelPlay and Unity Ads (advertising)</h3>
 <p>Our Games show rewarded and interstitial ads through Unity LevelPlay, a mediation service of Unity
 Technologies, which delivers ads from Unity Ads and may pass ad requests to other ad networks it works with.</p>
 <table>
   <tr><th>Data</th><th>Purpose</th></tr>
-  <tr><td>Advertising ID (a resettable device identifier) and app set ID</td><td>Serving and measuring ads, limiting repeated ads, fraud prevention</td></tr>
+  <tr><td>Advertising identifier: the Android Advertising ID, or on iOS the IDFA (only if you allow tracking); plus the Android app set ID or the iOS identifier for vendor (IDFV)</td><td>Serving and measuring ads, limiting repeated ads, fraud prevention</td></tr>
   <tr><td>Device information (model, operating system version, language, screen size, network type)</td><td>Delivering ads that render correctly</td></tr>
   <tr><td>Approximate location, derived from IP address (typically country or region level)</td><td>Showing region-appropriate ads and complying with local law</td></tr>
   <tr><td>Ad interaction events (impressions, clicks, rewards)</td><td>Measuring ad performance and calculating revenue</td></tr>
 </table>
 <p>Unity handles this data under the
 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity Game Player and App User Privacy Policy</a>.</p>
+
+<h3>Apple App Tracking Transparency (iOS)</h3>
+<p>On iOS, before any advertising identifier is used for tracking, the Game shows Apple&rsquo;s App
+Tracking Transparency prompt. Only if you tap &ldquo;Allow&rdquo; can the IDFA (Identifier for
+Advertisers) be read and passed to our advertising partners for personalised ads and ad
+measurement across other companies&rsquo; apps. If you choose &ldquo;Ask App Not to Track&rdquo;, the
+IDFA is not available to the Game and ads are not personalised with it. The IDFV (Identifier for
+Vendor) is an identifier shared only by apps from the same publisher on your device; it is used to
+limit repeated ads, prevent fraud and count installations, and is reset when you remove all of our
+apps. You can change your choice at any time in
+<code>Settings &rsaquo; Privacy &amp; Security &rsaquo; Tracking</code>.</p>
 
 <h3>Google AdMob (advertising, in a few Games)</h3>
 <p>A few of our Games show ads through Google AdMob instead of Unity LevelPlay. AdMob collects the
@@ -109,7 +122,7 @@ Games that use AdMob ask through the Google User Messaging Platform instead.</p>
   <tr><td>Device state at the time of the crash (model, OS version, available memory and storage, orientation)</td><td>Reproducing the conditions that caused the crash</td></tr>
 </table>
 
-<h3>Google Play Games (sign-in and cloud save)</h3>
+<h3>Google Play Games (sign-in and cloud save, Android only)</h3>
 
 <p>Some of our Games offer an optional Google Play Games sign-in. It is never required: you can
 decline it, or simply not use it, and the Game plays the same way without it. If you have signed
@@ -136,19 +149,22 @@ or delete that data: it is held by Google under your account, and the Game reads
 device where you are signed in. When you sign in on a device that already holds local progress,
 the Game compares the two saves and asks you which one to keep before anything is overwritten.</p>
 
-<h3>Google Play Billing (in-app purchases)</h3>
+<h3>In-app purchases (Google Play Billing and Apple StoreKit)</h3>
 
-<p>Purchases inside our Games are processed entirely by Google Play. Your card or other payment
-details are handled by Google and are never shared with us.</p>
+<p>Purchases inside our Games are processed entirely by Google Play on Android and by the Apple App
+Store (StoreKit) on iOS. Your card or other payment details are handled by Google or Apple and are
+never shared with us.</p>
 
 <table>
   <tr><th>Data</th><th>Purpose</th></tr>
-  <tr><td>Purchase confirmation from Google Play (item purchased, order ID, purchase time, purchase status)</td><td>Delivering the item you bought, and restoring it if you reinstall the Game</td></tr>
+  <tr><td>Purchase confirmation from Google Play or the App Store (item purchased, order or transaction ID, purchase time, purchase status)</td><td>Delivering the item you bought, and restoring it if you reinstall the Game</td></tr>
 </table>
 
 <p>Purchase records are kept by Google Play under the
 <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice" rel="noopener">Google Payments Privacy Notice</a>.
-Refunds are handled under the Google Play refund policy; see our
+On iOS, purchase records are kept by Apple under the
+<a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a>.
+Refunds are handled under the Google Play or Apple App Store refund policy; see our
 <a href="/terms/">Terms of Use</a>.</p>
 
 <h3>Playmetry (our own analytics)</h3>
@@ -177,7 +193,8 @@ that we can adjust without a new release.</p>
   <li>To measure whether advertising works and to detect invalid or fraudulent traffic.</li>
   <li>To understand how our Games are played, so we can balance difficulty and improve them.</li>
   <li>To identify, reproduce and fix crashes and performance problems.</li>
-  <li>To save your progress to your own Google account and restore it later, where you have signed in to Google Play Games.</li>
+  <li>To deliver the items you buy and restore them if you reinstall the Game.</li>
+  <li>To save your progress to your own Google account and restore it later, where you have signed in to Google Play Games (Android).</li>
 </ul>
 
 <p>We do not use this data to build a profile of you as an individual, and we do not attempt
@@ -189,7 +206,7 @@ to identify you by name.</p>
 
 <table>
   <tr><th>Purpose</th><th>Legal basis</th></tr>
-  <tr><td>Personalised advertising</td><td>Your consent, collected through the consent request shown in the Game</td></tr>
+  <tr><td>Personalised advertising</td><td>Your consent, collected through the consent request shown in the Game and, on iOS, your permission in the App Tracking Transparency prompt</td></tr>
   <tr><td>Non-personalised advertising, which funds the free Game</td><td>Our legitimate interest in offering the Game without charge</td></tr>
   <tr><td>Crash reporting and fixing</td><td>Our legitimate interest in keeping the Game stable</td></tr>
   <tr><td>Usage analytics</td><td>Our legitimate interest in understanding and improving the Game</td></tr>
@@ -202,7 +219,8 @@ to identify you by name.</p>
 <h2>Sharing</h2>
 
 <p>Data collected by the SDKs listed above is transmitted to <strong>Google LLC</strong>,
-<strong>Unity Technologies</strong> (advertising) and <strong>InMobi</strong> (consent). Data
+<strong>Unity Technologies</strong> (advertising) and <strong>InMobi</strong> (consent). On iOS,
+<strong>Apple Inc.</strong> processes in-app purchases and records your App Tracking Transparency choice. Data
 collected by Playmetry is not shared with anyone: it stays on our own server.</p>
 
 <ul>
@@ -237,7 +255,7 @@ collected by Playmetry is not shared with anyone: it stays on our own server.</p
 
 <h2>International transfers</h2>
 
-<p>Google, Unity and InMobi process and store the data described above on servers located in the United States
+<p>Google, Unity, InMobi and Apple process and store the data described above on servers located in the United States
 and in other countries, which may have data protection laws that differ from those of your own
 country. Where data originating in the European Economic Area, the United Kingdom or
 Switzerland is transferred outside those territories, the transfer relies on the safeguards
@@ -253,11 +271,14 @@ out in Google&rsquo;s
       personalised advertising on your device across all apps.</li>
   <li><strong>Opt out of personalised ads.</strong> The same Android settings screen offers this
       option. You will still see ads, but they will not be based on your interests.</li>
+  <li><strong>Tracking on iOS.</strong> Open <code>Settings &rsaquo; Privacy &amp; Security &rsaquo; Tracking</code>
+      and turn the Game off (or turn off &ldquo;Allow Apps to Request to Track&rdquo; for all apps). The
+      IDFA is then no longer available to the Game, and ads are no longer personalised with it.</li>
   <li><strong>Consent in the EEA, the UK and Switzerland.</strong> Where required, our Games show a
       consent request before any advertising identifier is used for personalisation, via
       InMobi Choice (or the Google User Messaging Platform in Games that use AdMob). To change
       or withdraw your choice later, email us at the address under <a href="#contact">Contact</a>
-      and we will reset it, or turn off ad personalisation in Android settings as described above.</li>
+      and we will reset it, or turn off ad personalisation in Android settings or Tracking in iOS settings as described above.</li>
   <li><strong>Industry opt-out tools.</strong> These are operated by third parties, not by us:
       <a href="https://optout.networkadvertising.org/" rel="noopener">Network Advertising Initiative</a>,
       <a href="https://optout.aboutads.info/" rel="noopener">Digital Advertising Alliance</a>,
@@ -283,13 +304,14 @@ of data associated with your device, email
 
 <ul>
   <li>the name of the Game,</li>
-  <li>your Advertising ID, or the approximate date and time you played, and</li>
-  <li>your device model and Android version.</li>
+  <li>your Advertising ID (Android), your IDFA if you allowed tracking (iOS), or the approximate date and time you played, and</li>
+  <li>your device model and Android or iOS version.</li>
 </ul>
 
 <p>We will acknowledge the request within 30 days. We delete the matching Playmetry records on
 our own server ourselves, and forward the rest to Google, Unity and InMobi for deletion of the associated records. You can delete your Advertising ID yourself at any time from Android
-settings, which takes effect immediately.</p>
+settings, or turn off Tracking for the Game in iOS settings, which takes effect immediately.
+Purchase records on iOS are held by Apple; see the Apple Privacy Policy to manage them.</p>
 
 <p>If you have used the Google Play Games sign-in, your cloud save is held in your own Google
 account and we can neither read nor delete it, so we cannot do this part for you. To remove it,
@@ -319,6 +341,7 @@ Google, Unity and InMobi and deleted on the following schedule:</p>
   <tr><td>Unity LevelPlay and Unity Ads advertising data</td><td>According to the <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" rel="noopener">Unity privacy policy</a></td></tr>
   <tr><td>InMobi Choice consent records</td><td>Stored on your device until you clear the Game&rsquo;s data; InMobi&rsquo;s own records according to the <a href="https://www.inmobi.com/privacy-policy" rel="noopener">InMobi privacy policy</a></td></tr>
   <tr><td>AdMob advertising data (Games that use AdMob)</td><td>According to the <a href="https://policies.google.com/technologies/retention" rel="noopener">Google retention policy</a></td></tr>
+  <tr><td>App Store purchase records (iOS)</td><td>Held by Apple according to the <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple Privacy Policy</a></td></tr>
   <tr><td>Google Play Games saved game data</td><td>Held in your Google account until you delete it, as described under <a href="#data-deletion">Data deletion requests</a></td></tr>
   <tr><td>Playmetry analytics on our own server</td><td>Kept while the Game is supported, and deleted on request</td></tr>
   <tr><td>Emails you send us</td><td>As long as needed to answer you, and no longer than 24 months</td></tr>
@@ -328,7 +351,7 @@ Google, Unity and InMobi and deleted on the following schedule:</p>
 
 <p>All data described here is transmitted over encrypted connections (HTTPS/TLS). Because we do
 not host this data on our own infrastructure (apart from Playmetry), it is stored on the systems of
-Google, Unity and InMobi and protected by their security measures.</p>
+Google, Unity, InMobi and Apple and protected by their security measures.</p>
 
 <h2>Your rights</h2>
 
@@ -355,7 +378,7 @@ to opt out of its &ldquo;sale&rdquo; or &ldquo;sharing&rdquo; for targeted adver
 (in-game and ad interactions) and &ldquo;geolocation data&rdquo; (approximate, from IP address)
 have been made available to Unity (and to Google, in Games that use AdMob) for personalised advertising, which may count as
 &ldquo;sharing&rdquo; under California law. To opt out, delete your Advertising ID or turn off ad
-personalisation in Android settings, as described in <a href="#your-choices">Your choices</a>.
+personalisation in Android settings, or turn off Tracking for the Game in iOS settings, as described in <a href="#your-choices">Your choices</a>.
 Because our Games are mobile apps, a browser-based Global Privacy Control signal does not reach
 them; the device setting is the equivalent control.</p>
 
@@ -377,7 +400,7 @@ here, we do not respond to it.</p>
 
 <p>We may update this policy when our Games change or when the law requires it. The
 &ldquo;Last updated&rdquo; date at the top of the page will change. Substantial changes will be
-announced in the Game or in its Google Play listing.</p>
+announced in the Game or in its Google Play or App Store listing.</p>
 
 <h2 id="contact">Contact</h2>
 
