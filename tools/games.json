@@ -48,6 +48,22 @@
     "video": ""
   },
   {
+    "slug": "smoky-skewers",
+    "name": "Smoky Skewers",
+    "store_name": "Smoky Skewers: Grill Jam",
+    "package": "com.afterhours.smoky.skewer",
+    "live": false,
+    "genre": "Puzzle",
+    "line": "Sort grilled skewers, match three of a kind and serve hungry customers.",
+    "about": "Tap a skewer on the charcoal grill to fill a customer's order with three of a kind. Only the top layer is in reach, and skewers nobody needs yet wait on a few small plates, so plan each pick before the plates fill up.",
+    "highlights": [
+      "Street-food skewers from glazed pork and prawns to golden corn",
+      "Layered grills, frozen skewers, lids and shutters to work around",
+      "Serve, Shuffle and Tongs boosters when you need a hand"
+    ],
+    "video": ""
+  },
+  {
     "slug": "sheep-loop",
     "name": "Sheep Loop",
     "store_name": "Sheep Loop: Flock Sort Puzzle",
