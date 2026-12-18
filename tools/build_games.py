@@ -143,11 +143,11 @@ def featured_cards() -> str:
     return "\n".join(out)
 
 
-def more_cards() -> str:
+def more_cards(games: list | None = None) -> str:
     """The scrolling row under the highlights: every other game, feature art shown whole; only games in development
-    carry a chip."""
+    carry a chip. The all-games page lays the same cards out in a grid."""
     out = []
-    for g in more_games():
+    for g in more_games() if games is None else games:
         slug = g["slug"]
         art = (
             f'<img src="/assets/games/{slug}/feature.webp" alt="{e(g["name"])} feature art" width="1024" height="500" '
@@ -234,7 +234,7 @@ def site_footer() -> str:
     """The footer on every page; its Games column lists the first two live games, then All games
     (three rows, like the Studio and Legal columns)."""
     games = [f'<li><a href="/games/{g["slug"]}/">{e(g["name"])}</a></li>' for g in live_games()[:2]]
-    games.append('<li><a href="/#games">All games</a></li>')
+    games.append('<li><a href="/games/">All games</a></li>')
     games_html = "".join(games)
     return f"""<footer>
   <div class="wrap">
@@ -264,10 +264,50 @@ def page(g: dict) -> str:
 {site_header()}
 
 <main class="page-main">
-  <a class="back" href="/#games"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg>All games</a>
+  <a class="back" href="/games/"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg>All games</a>
   <article class="game-card page-card">
     {card(g, "h1")}
   </article>
+</main>
+
+{site_footer()}
+
+</body>
+</html>
+"""
+
+
+def all_games_page() -> str:
+    """/games/: every game, live ones first, then those in development (the home page's "See all games")."""
+    head = PAGE_HEAD
+    for old, new in {
+        "__TITLE__": "All games - Afterhours Studio",
+        "__DESC__": f"Every game by Afterhours Studio: {len(live_games())} live on Google Play, "
+        f"{len(dev_games())} in development.",
+        "__NAME__": "All games",
+        "__LINE__": "Every game by Afterhours Studio.",
+        "/assets/games/__SLUG__/icon.webp": "/assets/brand/icon-180.png",
+        "/assets/games/__SLUG__/feature.webp": f"/assets/games/{featured_games()[0]['slug']}/feature.webp",
+        "games/__SLUG__/": "games/",
+        'type="image/webp"': 'type="image/png"',
+    }.items():
+        head = head.replace(old, new)
+    sections = []
+    for title, games in (("Live on Google Play", live_games()), ("In development", dev_games())):
+        if games:
+            sections.append(f"""  <h2>{title}</h2>
+  <div class="games-grid">
+{more_cards(games)}
+  </div>""")
+    body = "\n".join(sections)
+    return f"""{head}
+{site_header()}
+
+<main class="page-main all-main">
+  <a class="back" href="/"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg>Home</a>
+  <h1>All games</h1>
+  <p class="lead">{len(GAMES)} games made: {len(live_games())} live on Google Play, {len(dev_games())} coming soon.</p>
+{body}
 </main>
 
 {site_footer()}
@@ -322,6 +362,7 @@ def main() -> None:
         out = ROOT / "games" / g["slug"] / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page(g), encoding="utf-8", newline="")
+    (ROOT / "games" / "index.html").write_text(all_games_page(), encoding="utf-8", newline="")
     print(f"built {len(GAMES)} games")
 
 
