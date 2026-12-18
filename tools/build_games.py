@@ -105,7 +105,7 @@ def platforms(g: dict) -> str:
 def app_store_button(g: dict) -> str:
     """Download on the App Store when games.json has its URL, else a greyed "App Store soon"."""
     if g.get("app_store"):
-        return f'<a class="play" href="{e(g["app_store"])}" rel="noopener">{APPLE_ICON}Download on the App Store</a>'
+        return f'<a class="play" href="{e(g["app_store"])}" rel="noopener">{APPLE_ICON}Get it on the App Store</a>'
     return '<span class="play disabled" aria-disabled="true">App Store soon</span>'
 
 
