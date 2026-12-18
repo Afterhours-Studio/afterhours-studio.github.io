@@ -64,6 +64,22 @@
     "video": ""
   },
   {
+    "slug": "steady-ship",
+    "name": "Steady Ship",
+    "store_name": "Steady Ship: Cargo Balance",
+    "package": "com.afterhours.steadyship",
+    "live": false,
+    "genre": "Puzzle",
+    "line": "Drop crates from the crane, merge cargo and keep your ship steady on the waves.",
+    "about": "A crane swings each crate over the deck: tap to drop it at the right moment. Every crate has its own weight and the ship leans with the load, so balance it well or watch it tip. Merge alike crates to free up space, load them all and keep the ship level to win.",
+    "highlights": [
+      "Time your drops as the crane swings",
+      "Merge alike crates to save space on deck",
+      "Rails, curbs and rolling seas make each level a new challenge"
+    ],
+    "video": ""
+  },
+  {
     "slug": "sheep-loop",
     "name": "Sheep Loop",
     "store_name": "Sheep Loop: Flock Sort Puzzle",
