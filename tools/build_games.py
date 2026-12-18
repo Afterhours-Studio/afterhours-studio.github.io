@@ -129,7 +129,7 @@ def more_games() -> list:
 
 def stats() -> str:
     """The three numbers under the hero."""
-    rows = [(len(GAMES), "games made"), (len(live_games()), "live on Google Play"), (len(dev_games()), "coming soon")]
+    rows = [(len(GAMES), "games made"), (len(live_games()), "live on stores"), (len(dev_games()), "coming soon")]
     cells = "".join(f"<div><b>{n}</b><span>{label}</span></div>" for n, label in rows)
     return f'        <div class="stats">{cells}</div>'
 
@@ -302,7 +302,7 @@ def all_games_page() -> str:
     head = PAGE_HEAD
     for old, new in {
         "__TITLE__": "All games - Afterhours Studio",
-        "__DESC__": f"Every game by Afterhours Studio: {len(live_games())} live on Google Play, "
+        "__DESC__": f"Every game by Afterhours Studio: {len(live_games())} live on stores, "
         f"{len(dev_games())} in development.",
         "__NAME__": "All games",
         "__LINE__": "Every game by Afterhours Studio.",
@@ -313,7 +313,7 @@ def all_games_page() -> str:
     }.items():
         head = head.replace(old, new)
     sections = []
-    for title, games in (("Live on Google Play", live_games()), ("In development", dev_games())):
+    for title, games in (("Live on stores", live_games()), ("In development", dev_games())):
         if games:
             sections.append(f"""  <h2>{title}</h2>
   <div class="games-grid">
@@ -326,7 +326,7 @@ def all_games_page() -> str:
 <main class="page-main all-main">
   <a class="back" href="/"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg>Home</a>
   <h1>All games</h1>
-  <p class="lead">{len(GAMES)} games made: {len(live_games())} live on Google Play, {len(dev_games())} coming soon.</p>
+  <p class="lead">{len(GAMES)} games made: {len(live_games())} live on stores, {len(dev_games())} coming soon.</p>
 {body}
 </main>
 
