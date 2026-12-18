@@ -15,7 +15,8 @@ games.json fields: slug, name, store_name, package, live (true = Google Play but
 highlight cards on the home page, keep it to three; the rest go in the scrolling "More
 games" row), genre, line
 (one sentence on the home page card), about (two or three sentences on its page),
-highlights (two or three short points listed under it), video. Art lives in assets/games/<slug>/ (icon.webp 256 px, feature.webp
+highlights (two or three short points listed under it), video, app_store (optional: the game's App Store
+URL; shows the App Store button and "iOS"). Art lives in assets/games/<slug>/ (icon.webp 256 px, feature.webp
 1024x500).
 
 video: "" shows the feature art only; a path such as "/assets/games/<slug>/gameplay.mp4"
@@ -64,7 +65,7 @@ def card(g: dict, heading: str) -> str:
     return f"""<div class="card-head">
       <img src="/assets/games/{g['slug']}/icon.webp" alt="{e(g['name'])} app icon" width="76" height="76">
       <div>
-        <div class="meta">{chip_html}{e(g['genre'])}<span class="sep" aria-hidden="true"></span>Android</div>
+        <div class="meta">{chip_html}{e(g['genre'])}<span class="sep" aria-hidden="true"></span>{platforms(g)}</div>
         <{heading}>{e(g['name'])}</{heading}>
       </div>
     </div>
@@ -75,7 +76,7 @@ def card(g: dict, heading: str) -> str:
         {points}
         <p class="actions">
           <a class="play" href="{play_url}" rel="noopener">{PLAY_ICON}Get it on Google Play</a>
-          <span class="play disabled" aria-disabled="true">App Store soon</span>
+          {app_store_button(g)}
         </p>
         {note}
       </div>
@@ -87,6 +88,25 @@ PLAY_ICON = (
     '3.5Zm10.4 9.6 2.6 2.4-10.7 6.1 8.1-8.5Zm0-2.2L6.3 2.4 17 8.5l-2.6 2.4Zm4.2-1.5 2.9 1.7c.7.4.7 1.4 0 1.8l-2.9 '
     '1.7-2.8-2.6 2.8-2.6Z"/></svg>'
 )
+
+
+APPLE_ICON = (
+    '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.4 12.7c0-2.6 2.1-3.8 '
+    '2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 '
+    '1.2 1.8 2.6 3.1 2.6 1.2-.1 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-4ZM14 '
+    '5.1c.7-.8 1.1-1.9 1-3.1-1 .1-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4Z"/></svg>'
+)
+
+
+def platforms(g: dict) -> str:
+    return "Android &amp; iOS" if g.get("app_store") else "Android"
+
+
+def app_store_button(g: dict) -> str:
+    """Download on the App Store when games.json has its URL, else a greyed "App Store soon"."""
+    if g.get("app_store"):
+        return f'<a class="play" href="{e(g["app_store"])}" rel="noopener">{APPLE_ICON}Download on the App Store</a>'
+    return '<span class="play disabled" aria-disabled="true">App Store soon</span>'
 
 
 def live_games() -> list:
@@ -136,7 +156,7 @@ def featured_cards() -> str:
               <div class="meta">{chip_html}{e(g['genre'])}</div>
               <h3><a href="/games/{slug}/" data-game="{slug}">{e(g['name'])}</a></h3>
               <p>{e(g['line'])}</p>
-              {action}
+              <p class="actions">{action}{app_store_button(g) if g.get("app_store") else ""}</p>
             </div>
           </div>
         </article>""")
@@ -240,7 +260,7 @@ def site_footer() -> str:
   <div class="wrap">
     <div>
       <a class="brand" href="/"><img src="/assets/brand/icon-180.png" alt="" width="34" height="34">Afterhours Studio</a>
-      <p class="small">Mobile games for Android, with iOS to follow.</p>
+      <p class="small">Mobile games for Android and iOS.</p>
     </div>
     <div><h4>Games</h4><ul>{games_html}</ul></div>
     <div><h4>Studio</h4><ul><li><a href="/#studio">About</a></li><li><a href="mailto:support@aftergamelab.com">Contact</a></li><li><a href="https://github.com/Afterhours-Studio" rel="noopener">GitHub</a></li></ul></div>

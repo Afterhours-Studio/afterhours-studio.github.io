@@ -89,6 +89,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -.02
 .live-card h3 { font-size: 26px; }
 .live-card h3 a:hover { color: var(--accent); }
 .live-card p { color: var(--muted); margin: 6px 0 18px; }
+.live-card p.actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; }
 .chip { display: inline-flex; align-items: center; gap: 6px; font: 700 11px/1 var(--body); letter-spacing: .12em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
 .chip.on { background: var(--live-soft); color: var(--live); }
 .chip.on::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
@@ -105,7 +106,6 @@ h1, h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -.02
 .more-all { color: var(--muted); font-size: 15px; transition: color .2s ease; }
 .more-all span { display: inline-flex; align-items: center; gap: 4px; margin-left: 6px; color: var(--ink); font-weight: 600; white-space: nowrap; }
 .more-all:hover, .more-all:hover span { color: var(--accent, var(--ink)); }
-.all-main { width: min(1200px, 100% - 2 * var(--gutter)); }
 .all-main h1 { font-size: clamp(32px, 4vw, 48px); margin: 0 0 8px; }
 .all-main .lead { color: var(--muted); margin: 0 0 8px; font-size: 17px; }
 .all-main h2 { font-size: clamp(22px, 2.4vw, 28px); margin: 44px 0 18px; }
@@ -175,9 +175,16 @@ footer .small { color: var(--muted); font-size: 14px; margin-top: 14px; white-sp
   .game-card .card-body.has-video .card-text { display: flex; flex-direction: column; }
   .game-card .card-body.has-video .actions { margin-top: auto; }
 }
+/* Wide screens: the page and the modal take the site's full width, media beside the text */
+@media (min-width: 900px) {
+  .game-card .card-body { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+  .game-card .card-body .card-about { margin-top: 0; }
+  .game-card .card-body.has-video { grid-template-columns: 320px minmax(0, 1fr); gap: 48px; }
+  .game-card .card-text { max-width: 760px; }
+}
 
 /* Game modal: clicking a game card on the home page opens its card here */
-.game-modal { width: min(680px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); padding: 32px; border: 1px solid var(--line); border-radius: 28px; background: var(--raised); color: var(--ink); box-shadow: 0 32px 80px -24px rgba(0,0,0,.6); overflow: auto; overscroll-behavior: contain; }
+.game-modal { width: min(var(--wrap), 100vw - 2 * var(--gutter)); max-height: calc(100dvh - 32px); padding: 32px; border: 1px solid var(--line); border-radius: 28px; background: var(--raised); color: var(--ink); box-shadow: 0 32px 80px -24px rgba(0,0,0,.6); overflow: auto; overscroll-behavior: contain; }
 .game-modal::backdrop { background: rgba(14, 12, 10, .6); backdrop-filter: blur(6px); }
 .game-modal[open] { animation: modal-in .28s cubic-bezier(.2, .7, .3, 1); }
 @keyframes modal-in { from { opacity: 0; transform: translateY(14px) scale(.98); } }
@@ -187,7 +194,7 @@ html:has(.game-modal[open]) { overflow: hidden; }
 .game-modal-close:hover { color: var(--ink); border-color: var(--accent); }
 
 /* Game page (/games/<slug>/): the card on its own panel */
-.page-main { width: min(880px, 100% - 2 * var(--gutter)); margin: 40px auto 0; }
+.page-main { width: min(var(--wrap), 100% - 2 * var(--gutter)); margin: 40px auto 0; }
 .back { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-weight: 600; font-size: 15px; margin-bottom: 20px; }
 .back:hover { color: var(--ink); }
 .page-card { padding: 40px; border-radius: 28px; border: 1px solid var(--line); background: var(--raised); box-shadow: var(--shadow); }

@@ -94,7 +94,8 @@
       "Short levels, easy to pick up anywhere"
     ],
     "video": "/assets/games/sheep-loop/gameplay.mp4",
-    "featured": true
+    "featured": true,
+    "app_store": "https://apps.apple.com/app/sheep-loop-flock-sort-puzzle/id6844930962"
   },
   {
     "slug": "purlfect-pixels",
@@ -111,7 +112,8 @@
       "Peek at the finished picture when you need a clue",
       "Auto Knit and the Magic Spool for tricky boards"
     ],
-    "video": "/assets/games/purlfect-pixels/gameplay.mp4"
+    "video": "/assets/games/purlfect-pixels/gameplay.mp4",
+    "app_store": "https://apps.apple.com/app/purlfect-pixels-knit-puzzle/id6844850229"
   },
   {
     "slug": "wild-paws",
