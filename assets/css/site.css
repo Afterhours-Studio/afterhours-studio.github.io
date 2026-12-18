@@ -184,7 +184,7 @@ footer .small { color: var(--muted); font-size: 14px; margin-top: 14px; white-sp
 }
 
 /* Game modal: clicking a game card on the home page opens its card here */
-.game-modal { width: min(var(--wrap), 100vw - 2 * var(--gutter)); max-height: calc(100dvh - 32px); padding: 32px; border: 1px solid var(--line); border-radius: 28px; background: var(--raised); color: var(--ink); box-shadow: 0 32px 80px -24px rgba(0,0,0,.6); overflow: auto; overscroll-behavior: contain; }
+.game-modal { width: min(1040px, 100vw - 2 * var(--gutter)); max-height: calc(100dvh - 32px); padding: 32px; border: 1px solid var(--line); border-radius: 28px; background: var(--raised); color: var(--ink); box-shadow: 0 32px 80px -24px rgba(0,0,0,.6); overflow: auto; overscroll-behavior: contain; }
 .game-modal::backdrop { background: rgba(14, 12, 10, .6); backdrop-filter: blur(6px); }
 .game-modal[open] { animation: modal-in .28s cubic-bezier(.2, .7, .3, 1); }
 @keyframes modal-in { from { opacity: 0; transform: translateY(14px) scale(.98); } }
